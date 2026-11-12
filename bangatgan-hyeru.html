@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#231912">
+<title>방앗간 MC 혜루찡 공약표</title>
+<style>
+:root{color-scheme:light;--ink:#302019;--paper:#faf2e3;--line:#e9dac2;--accent:#9b3929;--gold:#f4ca81}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{width:min(100% - 36px,920px);margin-inline:auto}
+header{background:radial-gradient(ellipse at 90% 0%,#644127,transparent 58%),#231912;color:#fff2da;padding:50px 0 58px;border-bottom:4px solid var(--gold)}
+.hero{position:relative}
+.kicker{margin:0;color:var(--gold);font-size:clamp(1rem,3vw,1.3rem);font-weight:750;letter-spacing:.12em}
+h1{margin:.16em 0 .36em;font-size:clamp(2.7rem,9vw,5.65rem);letter-spacing:-.09em;line-height:1.12}
+.schedule{display:inline-flex;align-items:center;gap:10px;margin:0;padding:9px 15px;border:1px solid #ac8050;border-radius:40px;font-size:clamp(.84rem,2.8vw,1rem)}
+.schedule::before{content:"";width:7px;height:7px;background:var(--gold);border-radius:50%;flex:none}
+main{padding:32px 0 46px}
+.board{overflow:hidden;background:#fffcf5;border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px #4929110d}
+table{border-collapse:collapse;width:100%;text-align:left}
+thead{background:#f1e3ca;color:#63482e;font-size:.83rem}
+th,td{padding:15px clamp(12px,3.4vw,28px)}
+thead th:first-child{width:29%}
+tbody tr+tr{border-top:1px solid var(--line)}
+tbody th{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:clamp(.91rem,2.8vw,1.12rem);letter-spacing:-.035em}
+tbody th small{font-size:.75em;font-weight:550;color:#6e5140;margin-left:.35em}
+tbody td{font-size:clamp(.88rem,2.6vw,1.04rem)}
+tbody tr:nth-child(n+7){background:#fff5e4}
+tbody tr:last-child{background:#f5e3c5}
+tbody tr:nth-child(n+7) th{color:#8f3325}
+.bonus{color:#8f3325;font-weight:700}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+nav a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 16px;background:#fffcf5;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-weight:750;text-decoration:none}
+nav a:last-child{background:var(--accent);border-color:var(--accent);color:#fff8e9}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+nav a:focus-visible{outline:3px solid #9b3929;outline-offset:4px}
+@media(max-width:620px){header{padding:35px 0 39px}main{padding-top:21px}nav{grid-template-columns:1fr}th,td{padding-block:13px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hero">
+    <p class="kicker">방앗간 MC</p>
+    <h1>혜루찡 공약표</h1>
+    <p class="schedule">매주 월 · 금 4시 시작 · 펀네이션 라이브 방앗간</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="board" aria-label="금액별 공약표">
+    <table>
+      <thead><tr><th scope="col">금액</th><th scope="col">공약</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">1만원<small>이상</small></th><td>잘 챙겨드립니다!</td></tr>
+        <tr><th scope="row">10만원<small>이상</small></th><td>쪽셀 + <span class="bonus">역팬 5%</span></td></tr>
+        <tr><th scope="row">20만원<small>이상</small></th><td>사진방셀 2장 + <span class="bonus">역팬 5%</span></td></tr>
+        <tr><th scope="row">30만원<small>이상</small></th><td>움짤방셀 + <span class="bonus">역팬 5%</span></td></tr>
+        <tr><th scope="row">50만원<small>이상</small></th><td>정성움짤방셀 + <span class="bonus">역팬 5%</span></td></tr>
+        <tr><th scope="row">100만원<small>이상</small></th><td>알아서 잘 챙겨드립니다!</td></tr>
+        <tr><th scope="row">300만원<small>이상</small></th><td>본카톡 + 방송국꾸며주기 + <span class="bonus">역팬 5%</span></td></tr>
+        <tr><th scope="row">500만원<small>이상</small></th><td>300만원 공약 + 커데</td></tr>
+        <tr><th scope="row">1000만원<small>이상</small></th><td>모든공약 + 식데 + 루루가 알잘딱깔센</td></tr>
+        <tr><th scope="row">3000만원<small>이상</small></th><td>루루가 알잘딱깔센 ^^</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <nav aria-label="방앗간 바로가기">
+    <a href="https://bang-atgan.com/">방앗간 공식 홈페이지 <span aria-hidden="true">↗</span></a>
+    <a href="https://bang-atgan.com/signatures">방앗간 시그니처 목록 <span aria-hidden="true">↗</span></a>
+    <a href="https://www.funnation.co.kr/store/bang">방앗간 펀네이션 <span aria-hidden="true">↗</span></a>
+  </nav>
+</main>
+</body>
+</html>
